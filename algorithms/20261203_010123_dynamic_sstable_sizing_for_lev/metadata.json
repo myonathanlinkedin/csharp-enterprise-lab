@@ -1,0 +1,12 @@
+{
+  "topic": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-03T01:01:23.529293+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
