@@ -1,0 +1,13 @@
+{
+  "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-05T08:04:10.526189+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
