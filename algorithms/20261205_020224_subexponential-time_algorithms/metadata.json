@@ -1,0 +1,13 @@
+{
+  "topic": "Subexponential-Time Algorithms for k-Set Cover and Hamiltonicity via Containers",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-05T02:02:24.762112+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
