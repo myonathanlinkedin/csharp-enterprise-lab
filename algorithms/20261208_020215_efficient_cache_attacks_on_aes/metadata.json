@@ -1,0 +1,12 @@
+{
+  "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-08T02:02:15.935107+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
