@@ -1,0 +1,12 @@
+{
+  "topic": "A data-driven method for constitutive-model-free multiscale concurrent analysis",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-10T09:01:51.591234+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
