@@ -1,0 +1,12 @@
+{
+  "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-11T05:01:41.531089+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
