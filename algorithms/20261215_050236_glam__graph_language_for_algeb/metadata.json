@@ -1,0 +1,12 @@
+{
+  "topic": "GLAM: Graph Language for Algebraic Manipulation",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-15T05:02:36.340037+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
