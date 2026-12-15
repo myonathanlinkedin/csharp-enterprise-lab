@@ -1,0 +1,12 @@
+{
+  "topic": "Passenger Queue Simulation Analysis and Optimization at The Check-in Counter of Yogyakarta",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-15T05:02:03.972094+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
