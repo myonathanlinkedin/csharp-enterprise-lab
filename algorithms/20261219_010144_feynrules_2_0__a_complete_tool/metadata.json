@@ -1,0 +1,12 @@
+{
+  "topic": "FeynRules 2.0 \u2014 A complete toolbox for tree-level phenomenology",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-19T01:01:44.094536+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
