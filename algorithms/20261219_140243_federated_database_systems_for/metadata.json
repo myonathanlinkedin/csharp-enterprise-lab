@@ -1,0 +1,12 @@
+{
+  "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-19T14:02:43.660642+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
