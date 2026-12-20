@@ -1,0 +1,13 @@
+{
+  "topic": "Better reporting of interventions: template for intervention description and replication",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-20T23:02:55.973277+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
