@@ -1,0 +1,13 @@
+{
+  "topic": "Approximation Algorithm for Shortest Path in Large Social Networks",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-22T05:01:52.138789+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
