@@ -1,0 +1,13 @@
+{
+  "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-22T17:01:53.002447+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
