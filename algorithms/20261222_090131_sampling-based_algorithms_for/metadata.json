@@ -1,0 +1,12 @@
+{
+  "topic": "Sampling-based algorithms for optimal motion planning",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-22T09:01:31.219630+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
