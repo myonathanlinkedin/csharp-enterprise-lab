@@ -1,0 +1,13 @@
+{
+  "topic": "IBFT: An Impartial Byzantine Fault Tolerance Consensus Protocol for Blockchain",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-25T08:02:37.831824+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
