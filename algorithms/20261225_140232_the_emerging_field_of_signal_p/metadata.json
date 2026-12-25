@@ -1,0 +1,13 @@
+{
+  "topic": "The emerging field of signal processing on graphs",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-25T14:02:32.549037+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "types.cs",
+    "engine.cs",
+    "main.cs"
+  ]
+}
