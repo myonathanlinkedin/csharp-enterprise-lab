@@ -1,0 +1,12 @@
+{
+  "topic": "The Overlooked Potential of Memory Sharing in Serverless Computing",
+  "language": "C#",
+  "extension": ".cs",
+  "category": "csharp",
+  "timestamp_utc": "2026-12-27T05:02:58.258027+00:00",
+  "source_file": "main.cs",
+  "files": [
+    "core.cs",
+    "main.cs"
+  ]
+}
